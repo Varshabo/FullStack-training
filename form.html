@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <h2>Student Registration Form</h2>
+    <form>
+        <label>NAME</label>
+        <input type="text" placeholder="Enter your name" required>
+        <br>
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required>
+        <br>
+        <label>phone no</label>
+        <input type="tel" placeholder="Enter your Mobile no" required>
+        <br>
+        <label>Password</label>
+        <input type="password" placeholder="Enter your password" required>
+        <br>
+        <label>Gender</label>
+        <input type="radio" name="gender">Male
+        <input type="radio" name="gender">Female
+        <br>
+        <label>Kills</label>
+        <input type="checkbox" name="kills">Java
+        <input type="checkbox" name="kills">Python
+        <input type="checkbox" name="kills">JavaScript
+        <br>
+        <label for="">Course:</label>
+
+        <select name="course" id="">
+            <optgroup label="Programing">
+                <option value="">C</option>
+                <option value="">C++</option>
+            </optgroup>
+            <optgroup label="Web Development">
+                <option value="">HTML</option>
+                <option value="">CSS</option>
+                <option value="">JavaScript</option>
+            </optgroup>
+            <option value="">Select your course</option>
+            <option value="">BCA</option>
+            <option value="">MCA</option>
+            <option value="">B.Tech</option>
+            <option value="">M.Tech</option>
+        </select>
+        <br>
+        <textarea rows="5" cols="30" ></textarea>
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>

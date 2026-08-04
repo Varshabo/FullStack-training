@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Character Counter</h2>
+    <input type="text" id="text" oninput="countCharacters()" placeholder="Type something...">
+    <h2 id="count">Character Count: 0</h2>
+    <script>
+        function countCharacters() {
+            let inputText = document.getElementById("text").value;
+            let length = inputText.length;
+            document.getElementById("count").innerHTML = "Character Count: " + length;
+            if (length > 35) {
+                alert("Character limit exceeded!");
+            } else {
+                document.getElementById("output").innerHTML = "Character: " + length;
+            }
+        }
+    </script>
+</body>
+</html>
